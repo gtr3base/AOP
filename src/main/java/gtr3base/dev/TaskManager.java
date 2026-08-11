@@ -26,7 +26,7 @@ public class TaskManager {
         //System.out.println("TaskManager preDestroy");
     }
 
-    @Loggable
+    @Loggable(times = 3)
     public Integer printTask(){
         if(task == null){
             System.out.println("No current task");

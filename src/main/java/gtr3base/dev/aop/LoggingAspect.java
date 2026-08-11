@@ -55,6 +55,8 @@ public class LoggingAspect {
 
     @Before("@annotation(loggable)")
     public void log(JoinPoint joinPoint, Loggable loggable) {
-        System.out.println("LOG: before method: " + joinPoint.getSignature().getName());
+        for(int i =0;i<loggable.times();i++){
+            System.out.printf("LOG %s: before method:%s\n",loggable.value(),joinPoint.getSignature().getName());
+        }
     }
 }

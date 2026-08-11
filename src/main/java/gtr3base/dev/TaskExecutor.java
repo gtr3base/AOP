@@ -13,7 +13,7 @@ public class TaskExecutor {
         this.task = task;
     }
 
-    @Loggable
+    @Loggable(value = "ERROR", times = 10)
     public void executeTask(){
         System.out.printf("Executing task %s, it takes %s%n", task.getName(), task.getDuration());
     }
